@@ -78,8 +78,15 @@ Classic JCC, estilo Magic pero peor
     - Los enemigos tendrán sistema de combate similar al jugador, pero mucho más limitado
     - Los objetos se podrán utilizar sin coste alguno de la "energía"
 
+- Enemigos
+    - Se pueden mover libremente
+    - Tendrán un area de "visión" donde si ven al jugador, irán a por él
+    - Su mazo estarán limitados a N cartas distintas y los jefes tendrán M (M>N). Se podrá definir de acuerdo al tipo de enemigo y nivel/avance del jugador
+    - En caso de existir trampas, los enemigos que se consideren "no inteligentes" pueden pisarlas, los "inteligentes" las evitarán
+
 # Possible future work
-    - Sistema de loot de enemigos para poder realizar crafting de objetos/cartas
-    - Sistema de misiones autogeneradas
-    - Conservar objetos/cartas obtenidas durante el run
-    - Clases de personajes con distintos atributos/limitaciones de inicio
+
+- Sistema de loot de enemigos para poder realizar crafting de objetos/cartas
+- Sistema de misiones autogeneradas
+- Conservar objetos/cartas obtenidas durante el run
+- Clases de personajes con distintos atributos/limitaciones de inicio
