@@ -1,0 +1,21 @@
+# Run
+Conjunto de stages conectadas.
+
+**Run** > Stage > Habitación > (Zona de combate)
+
+# Stage
+Espacio físico y explorable por el jugador. Idealmente se autogenera y está compuesto de habitaciones de explorables en las que puede haber enemigos y recompensas.
+
+Run > **Stage** > Habitación > (Zona de combate)
+
+# Habitación
+Espacio físico y explorable por el jugador donde están presentes los enemigos y las recompensas.
+
+Run > Stage > **Habitación** > (Zona de combate)
+
+
+# Zona de combate
+Espacio etéreo donde se desarrollan los combates. Es independiente de la habitación ya que no pertenece al espacio físico explorable, sin embargo, puede tener una estética relacionada con la habitación desde la que se entró.
+
+Run > Stage > Habitación > **(Zona de combate)**
+
