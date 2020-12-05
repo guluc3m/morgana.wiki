@@ -27,7 +27,7 @@
         - Si existe algún boss final, solo habrá 1 posible continuación
     - Las _stages_ pueden tener la salida disponible desde el principio o estar bloqueada y requerir alguna acción por parte del jugador
 
-- Combate
+- Duelo
     - Será por turnos
     - En el turno del jugador se podrán jugar N cartas (TBD) que dependerá de la "energía" (TBD) disponible y el coste de las cartas
     - El nº de cartas que se tienen por turno está limitado a N (TBD)
