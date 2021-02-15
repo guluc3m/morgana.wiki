@@ -17,7 +17,7 @@ En los niveles tendremos 4 tipos de objetos/assets distintos con los que interac
 
 1. Puertas:
     * Las puertas separan las distintas salas con las que se compone un nivel.
-    * El jugador no tiene visión de la sala detrás de la puerta.
+    * El jugador no tiene visión de la sala detrás de la puerta cerrada.
     * El jugador es totalmente libre de moverse por las salas una vez haya abierto la puerta.
     * Las puertas pueden necesitar de llaves para abrirse, por lo tanto en ese caso, el jugador deberá obtener previamente la llave.
     * Todas las llaves valen para todas las puertas.
