@@ -51,4 +51,27 @@ En los niveles tendremos 4 tipos de objetos/assets distintos con los que interac
 
 ## Gestión de mazos
 
+* El jugador contará con un mazo básico con el que inicia la partida. Las cartas que componen este mazo básico se podrán modificar a medida que se avancen en los niveles y se desbloqueen cartas.
+
+* El mazo de puede modificar en cualquier momento durante la exploración de la mazmorra. No se puede modificar (como es de esperar) dentro del combate.
+
+* El jugador podrá gestionar un mazo de juego con el que enfrentarse a los enemigos. Esto ocurrirá dentro del nivel en el que se sitúe el jugador.
+
+* La gestión del mazo ocurrirá en una opción del menú de juego, y tendrá una vista similar a la del Heartstone (TBD)
+
+<img src="http://oyster.ignimgs.com/mediawiki/apis.ign.com/hearthstone-heroes-of-warcraft/b/be/Hearthstone_2013-08-23_12-08-44-50.jpg" width="611" height="344"  alt="Pantalla de gestión de mazos en el Heartstone"/>
+
+* El número máximo de cartas repetidas del mismo tipo es de 2.
+
+* El número máximo de cartas en la baraja es de 20.
+
+* El número mínimo de cartas en la baraja es de 15.
+
+* Adicionalmente a las cartas del mazo, el jugador se podrá equipar objetos en forma de cartas que podrán proporcionarle bonificadores o cartas extras a la baraja. Por ejemplo: El jugador se equipa "Espada del Fuego Infernal", la carta/objeto podría otorgarle un bonus de daño a las cartas que causen "Quemadura" y/o añadirle a la baraja una carta relacionada con la carta, quizás algo como "Quemadura" que tendrá su daño, efecto...
+
+* Las cartas extras otorgadas por los objetos no cuentan de cara al límite de 20 del mazo. Por lo que el jugador puede acabar con más de 20 cartas en la baraja.
+
+* **TBD**: El jugador podrá crear/no podrá cartas que le falten de la "colleción"
+* **TBD**: Relacionado con la creación de cartas, el jugador podrá/no podrá crear duplicados de cartas ya conocidas.
+
 ## Juego de cartas
