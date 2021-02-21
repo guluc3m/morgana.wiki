@@ -52,19 +52,14 @@ En los niveles tendremos 4 tipos de objetos/assets distintos con los que interac
 ## Gestión de mazos
 
 * El jugador contará con un mazo básico con el que inicia la partida. Las cartas que componen este mazo básico se podrán modificar a medida que se avancen en los niveles y se desbloqueen cartas.
-
 * El mazo de puede modificar en cualquier momento durante la exploración de la mazmorra. No se puede modificar (como es de esperar) dentro del combate.
-
 * El jugador podrá gestionar un mazo de juego con el que enfrentarse a los enemigos. Esto ocurrirá dentro del nivel en el que se sitúe el jugador.
-
 * La gestión del mazo ocurrirá en una opción del menú de juego, y tendrá una vista similar a la del Heartstone (TBD)
 
 <img src="http://oyster.ignimgs.com/mediawiki/apis.ign.com/hearthstone-heroes-of-warcraft/b/be/Hearthstone_2013-08-23_12-08-44-50.jpg" width="611" height="344"  alt="Pantalla de gestión de mazos en el Heartstone"/>
 
 * El número máximo de cartas repetidas del mismo tipo es de 2.
-
 * El número máximo de cartas en la baraja es de 20.
-
 * El número mínimo de cartas en la baraja es de 15.
 
 * Adicionalmente a las cartas del mazo, el jugador se podrá equipar objetos en forma de cartas que podrán proporcionarle bonificadores o cartas extras a la baraja. Por ejemplo: El jugador se equipa "Espada del Fuego Infernal", la carta/objeto podría otorgarle un bonus de daño a las cartas que causen "Quemadura" y/o añadirle a la baraja una carta relacionada con la carta, quizás algo como "Quemadura" que tendrá su daño, efecto...
@@ -74,4 +69,72 @@ En los niveles tendremos 4 tipos de objetos/assets distintos con los que interac
 * **TBD**: El jugador podrá crear/no podrá cartas que le falten de la "colleción"
 * **TBD**: Relacionado con la creación de cartas, el jugador podrá/no podrá crear duplicados de cartas ya conocidas.
 
+## Cartas
+
+En esta sección se explica la estructura de las cartas
+
+Las cartas vienen identificadas por hasta 4 atributos:
+1. Tipo
+2. Pericia
+3. Daño
+4. Efecto
+
+### Tipo
+
+Indica el tipo de la carta. Las cartas pueden ser:
+
+* Objeto: Cartas que se equipan en el personaje y pueden otorgar un bonus y/o añadir cartas a la baraja. No se pueden utilizar dentro del combate.
+* De Juego: Cartas que se utilizan dentro de los combates.
+
+### Pericia
+
+* Todas las cartas poseen un requisito de "Pericia".
+* La "Pericia" es una característica del personaje que va aumentando a medida que sube de nivel y progresa en los niveles/stages.
+* El jugador podrá equiparse y añadirse a la baraja cartas que tengan una Pericia <= A la Pericia del personaje.
+
+### Daño
+
+* Por lo general las cartas harán daño al objetivo. Este daño puede ser negativo (quita vida) o positivo (cura).
+
+### Efectos
+
+* Pueden existir cartas que tengan efectos asociados, por ejemplo, Daño en el Tiempo, Protección de daño... 
+* Los efectos pueden durar más de un turno y pueden afectar tanto a enemigos como al jugador.
+
 ## Juego de cartas
+
+En este apartado se explica el flujo de juego de las cartas en una pantalla de lucha.
+
+1. Comienza el combate.
+2. Normalmente empezará el jugador luchando a no ser que sea una situación especial, como podría ser una emboscada (TBD).
+3. El jugador roba 4 cartas de su mazo.
+4. El jugador puede jugar tantas cartas de su mano como quiera.
+5. Una vez ha jugado todas sus cartas o pasa turno le toca al enemigo.
+6. Cada enemigo juega las cartas correspondientes que les toquen.
+7. El jugador roba de nuevo hasta tener 4 cartas en la mano.
+8. Repetir desde el paso 4.
+
+* No se pueden descartar cartas de la mano.
+* Se puede pasar el turno sin haber jugado cartas.
+
+### ¿Qué ocurre si se acaba el mazo?
+
+* Cuando se acaba el mazo se barajean de nuevo todas las cartas en el montón de descartes y se sigue jugando normal.
+* Si el jugador tiene la mano vacía y en el mazo queda 1 carta, el jugador roba 1 carta, no 4.
+* Al mezclar de nuevo el mazo no se incluyen cartas que puedan ser de 1 solo uso (por pelea) o se exilien al jugarlas (por pelea).
+
+TBD: ¿Atributo "Velocidad" para determinar los turnos de juego? ¿Turnos intercalados entre jugador y enemigos? ¿Juega el jugador y luego todos los bichos?
+
+## Dataset de cartas
+
+En este apartado aparecerán las cartas definidas para el juego.
+
+(https://www.tablesgenerator.com/markdown_tables)
+
+| Nombre      | Pericia | Imagen                                | Objetivo | Daño | Descripción (En cursiva como una cita)                                      | Efecto                              |
+|-------------|---------|---------------------------------------|----------|------|-----------------------------------------------------------------------------|-------------------------------------|
+| Booo        | 1       | <Fantasma asustando>                  | Enemigo  | -2   | No hay nada como un buen susto                                              | -                                   |
+| Escalofríos | 1       | <Persona asustada>                    | Enemigo  | -2   | ¿No ha bajado mucho la temperatura?                                         | -                                   |
+| Posesión    | 1       | <Persona pegándose a si misma>        | Enemigo  | -5   | ¿Pero porqué te pegas?                                                      | -                                   |
+| TBD         | 1       | <TBD: Algo relacionado con el fuego?> | Enemigo  | -1   | Como ser espectral puedes jugar con los elementos un poco a tu antojo       | 2 puntos de daño de fuego por turno |
+| Chupa-almas | 1       | <Succionar el alma de un bicho>       | Jugador  | 4    | Esto hará que se lo piensen dos veces antes de intentar hacerte desaparecer | -                                   |
