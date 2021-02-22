@@ -70,7 +70,7 @@ En los niveles tendremos 4 tipos de objetos/assets distintos con los que interac
 * **TBD**: El jugador podrá crear/no podrá cartas que le falten de la "colleción"
 * **TBD**: Relacionado con la creación de cartas, el jugador podrá/no podrá crear duplicados de cartas ya conocidas.
 
-## Gestión de recursos
+## Gestión de objetos
 
 Los objetos que el jugador puede obtener y llevar consigo en el inventario se dividen en grupos.
 
