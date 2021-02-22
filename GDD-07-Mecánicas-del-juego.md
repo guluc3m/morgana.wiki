@@ -60,12 +60,12 @@ En los niveles tendremos 4 tipos de objetos/assets distintos con los que interac
 <img src="http://oyster.ignimgs.com/mediawiki/apis.ign.com/hearthstone-heroes-of-warcraft/b/be/Hearthstone_2013-08-23_12-08-44-50.jpg" width="611" height="344"  alt="Pantalla de gestión de mazos en el Heartstone"/>
 
 * El número máximo de cartas repetidas del mismo tipo es de 2.
-* El número máximo de cartas en la baraja es de 20.
-* El número mínimo de cartas en la baraja es de 15.
+* El número máximo de cartas en la baraja es de 15.
+* El número mínimo de cartas en la baraja es de 10.
 
-* Adicionalmente a las cartas del mazo, el jugador se podrá equipar objetos en forma de cartas que podrán proporcionarle bonificadores o cartas extras a la baraja. Por ejemplo: El jugador se equipa "Espada del Fuego Infernal", la carta/objeto podría otorgarle un bonus de daño a las cartas que causen "Quemadura" y/o añadirle a la baraja una carta relacionada con la carta, quizás algo como "Quemadura" que tendrá su daño, efecto...
+* Adicionalmente a las cartas del mazo, el jugador se podrá equipar objetos en forma de cartas que podrán proporcionarle bonificadores o cartas extras a la baraja. Por ejemplo: El jugador se equipa "Espada del Fuego Infernal", la carta/objeto podría otorgarle un bonus de daño a las cartas que causen "Quemadura" y/o añadirle a la baraja una carta relacionada con el objeto, quizás algo como "Quemadura" que tendrá su daño, efecto...
 
-* Las cartas extras otorgadas por los objetos no cuentan de cara al límite de 20 del mazo. Por lo que el jugador puede acabar con más de 20 cartas en la baraja.
+* Las cartas extras otorgadas por los objetos no cuentan de cara al límite de cartas del mazo. Por lo que el jugador puede acabar con más de <límite de cartas> cartas en la baraja.
 
 * **TBD**: El jugador podrá crear/no podrá cartas que le falten de la "colleción"
 * **TBD**: Relacionado con la creación de cartas, el jugador podrá/no podrá crear duplicados de cartas ya conocidas.
@@ -153,8 +153,8 @@ En este apartado aparecerán las cartas definidas para el juego.
 
 | Nombre      | Pericia | Imagen                                | Objetivo | Daño | Descripción (En cursiva como una cita)                                      | Efecto                              |
 |-------------|---------|---------------------------------------|----------|------|-----------------------------------------------------------------------------|-------------------------------------|
-| Booo        | 1       | <Fantasma asustando>                  | Enemigo  | -2   | No hay nada como un buen susto                                              | -                                   |
-| Escalofríos | 1       | <Persona asustada>                    | Enemigo  | -2   | ¿No ha bajado mucho la temperatura?                                         | -                                   |
-| Posesión    | 1       | <Persona pegándose a si misma>        | Enemigo  | -5   | ¿Pero porqué te pegas?                                                      | -                                   |
-| TBD         | 1       | <TBD: Algo relacionado con el fuego?> | Enemigo  | -1   | Como ser espectral puedes jugar con los elementos un poco a tu antojo       | 2 puntos de daño de fuego por turno |
-| Chupa-almas | 1       | <Succionar el alma de un bicho>       | Jugador  | 4    | Esto hará que se lo piensen dos veces antes de intentar hacerte desaparecer | -                                   |
+| Booo        | 1       | \<Fantasma asustando>                  | Enemigo  | -2   | No hay nada como un buen susto                                              | -                                   |
+| Escalofríos | 1       | \<Persona asustada>                    | Enemigo  | -2   | ¿No ha bajado mucho la temperatura?                                         | -                                   |
+| Posesión    | 1       | \<Persona pegándose a si misma>        | Enemigo  | -5   | ¿Pero porqué te pegas?                                                      | -                                   |
+| TBD         | 1       | \<TBD: Algo relacionado con el fuego?> | Enemigo  | -1   | Como ser espectral puedes jugar con los elementos un poco a tu antojo       | 2 puntos de daño de fuego por turno |
+| Chupa-almas | 1       | \<Succionar el alma de un bicho>       | Jugador  | 4    | Esto hará que se lo piensen dos veces antes de intentar hacerte desaparecer | -                                   |
