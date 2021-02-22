@@ -89,3 +89,47 @@ La mayoría de los enemigos a los que se enfrentará el jugador son **enemigos c
 Sin embargo, como mecanismo de regulación de progresión, ciertas salas de cada mazmorra definidas a nivel de diseño, presentarán un **mini jefe**. Estos enemigos suponen un desafío ineludible o difícilmente evitable que el jugador debe superar para seguir avanzando. Su dificultad es notablemente alta respecto a los **enemigos comunes** presentes en el nivel de profundidad en el que se encuentra, y requiere de una alta inversión de recursos previa o durante el duelo para poder ser superado. Vencer a un **mini jefe** siempre supone una recompensa de alto valor y un cambio en el estado de juego (al menos la primera vez que se derrota), de forma que el jugador sienta que es derrotar a un **mini jefe** es un evento importante y trascendente en el juego.
 
 Por último, también existen los **Jefes**. Los **Jefes** son enemigos especialmente poderosos dentro del nivel de profundidad en el que se encuentran y son completamente ineludibles, suponen una auténtica barrera en el progreso del juego y su superación siempre lleva asociada recompensas muy valiosas y el avance argumental de la historia, así como un cambio muy notable en el estado del juego, como puede ser desbloquear una nueva mazmorra, recetas de construcción o mejora en los artículos obtenibles en tiendas.
+
+# Lista de enemigos
+
+Los enemigos que aparecen en el juego poseen una ficha de enemigo que recoge todos aquellos aspectos de diseño referentes a ellos y que será reflejada en su mayor parte en el bestiario, siendo el bestiario un recurso de consulta dentro del juego en el que el jugador puede obtener información total o parcial de aquellos enemigos presentes en el juego. La estructura de la ficha de un enemigo contiene las mismas secciones que las presentadas en la sección *Cómo es un enemigo*.
+
+## El básico
+
+- Clase. POR DEFINIR
+- Nivel. 1
+- Salud. 5
+- Mazo. 
+  - Booo x 2
+- Estrategia. Jugar todas las cartas
+- Habilidades. Ninguna
+- *Loot*.
+  - Vendible 1
+
+## El Fuerte
+
+- Clase. POR DEFINIR
+- Nivel. 2
+- Salud. 12
+- Mazo. 
+  - Booo x 5
+  - Super Booo x 2
+- Estrategia. Jugar todas las cartas
+- Habilidades. Ninguna
+- *Loot*.
+  - Vendible 1
+  - Vendible 2
+  - Poción de curar
+
+# El útil
+
+- Clase. POR DEFINIR
+- Nivel. 2
+- Salud. 20
+- Mazo. 
+  - Booo x 4
+  - Fortaleza x 3
+- Estrategia. Jugar todas las cartas
+- Habilidades. Ninguna
+- *Loot*.
+  - Material 1
