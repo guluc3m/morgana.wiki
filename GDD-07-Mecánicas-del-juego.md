@@ -69,6 +69,8 @@ En los niveles tendremos 4 tipos de objetos/assets distintos con los que interac
 
 * **TBD**: El jugador podrá crear/no podrá cartas que le falten de la "colleción"
 * **TBD**: Relacionado con la creación de cartas, el jugador podrá/no podrá crear duplicados de cartas ya conocidas.
+* **TBD**: El jugador consigue loot en las mazmorras. Este loot se divide en permanente y temporal. El permanente son cartas repetidas de las ya conocidas o cartas nuevas. El loot temporal son objetos equipables y consumibles.
+* **TBD**: El jugador podría subir de nivel las cartas que ya conoce utilizando duplicados. TDB el escalado de las cartas, cuántas son necesarias y cuántos niveles máximos hay.
 
 ## Gestión de objetos
 
