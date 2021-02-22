@@ -8,4 +8,4 @@ Las mazmorras o mundos podrían representarse siempre con una estética similar 
 
 ![](https://elandroidelibre.elespanol.com/wp-content/uploads/2015/02/Limbo.jpg)
 ![](https://lavozdeltrubia.es/wp-content/uploads/2016/10/expo-fina-menendez.jpg)
-![](https://runru
+![](https://runrunes.org/wp-content/uploads/2020/09/En-el-limbo-01.jpg)
