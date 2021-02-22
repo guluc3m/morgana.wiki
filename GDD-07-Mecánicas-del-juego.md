@@ -1,7 +1,8 @@
-El juego estará compuesto de 3 mecánicas principales:
+El juego estará compuesto de 4 mecánicas principales:
 
 * Exploración de los niveles
 * Gestión de mazos
+* Gestión de objetos
 * Juego de cartas (combates)
 
 
@@ -68,6 +69,25 @@ En los niveles tendremos 4 tipos de objetos/assets distintos con los que interac
 
 * **TBD**: El jugador podrá crear/no podrá cartas que le falten de la "colleción"
 * **TBD**: Relacionado con la creación de cartas, el jugador podrá/no podrá crear duplicados de cartas ya conocidas.
+
+## Gestión de recursos
+
+Los objetos que el jugador puede obtener y llevar consigo en el inventario se dividen en grupos.
+
+- Consumibles. Son objetos útiles por sí mismos y usables por el jugador fuera de un duelo. Este tipo de objetos suelen ser, por ejemplo, pociones que modifican estadísticas, objetos que permiten al jugador salir inmediatamente de la mazmorra o pesticidas que alejan enemigos o cambian la posibilidad de que aparezcan algunos en concreto.
+- De exploración. Son aquellos objetos cuya utilidad se reduce al ámbito de la exploración y en algunos casos se pierden al salir de una mazmorra. Son, por ejemplo, las llaves o los permisos de exploración.
+- Cartas. Las cartas los objetos de duelo. Componen el mazo y pueden intercambiarse para elaborar diferentes estrategias.
+- Materiales. Son objetos inútiles en sí mismos pero que sirven para construir objetos útiles como consumibles, objetos de exploración o cartas. Suelen ser encontrados en cofres o como *loot* de diferentes enemigos.
+
+### El mercado
+
+Uno de los métodos para obtener recursos es la compra en el mercado. El mercado habitualmente permitirá al jugador obtener los recursos más básicos a un precio razonable, como pueden ser las pociones. También pondrá a la venta cartas especiales.
+
+Por otra parte, el mercado permitirá vender objetos al jugador, pudiendo así deshacerse de aquellos objetos que ya no le sean útiles o que le interese cambiar por dinero.
+
+### La forja
+
+Además de vender y usar los objetos, el jugador puede emplearlos para crear objetos más complejos combinando varios. Esta mecánica se llama forja y el jugador puede consultar que objetos puede crear y que objetos necesita combinar. Los objetos combinados se pierden.
 
 ## Cartas
 
