@@ -47,5 +47,5 @@ _Nota: Estos personajes tienen menos relevancia, su interacción con ellos es m�
 * **Perro** u otro animal: Lo puedes rescatar de algún nivel y entonces aparece junto al resto de fantasmas, si te acercas mucho te sigue el resto del tiempo que estés por esa zona. No entra en mazmorra, sólo te sigue cuando estás fuera. Podría traerle algún objeto al personaje de vez en cuando (la relevancia del objeto es puede ser la que queramos). No lo recuerdas, pero es tu perro. Se representa como un fantasma más pequeño, con orejas y hocico.
 
 ## Personajes Especiales
-_Nota: estos personajes son gente importante dentro de la historia del mundo del que vienen los personajes, o del Limbo. No tienen por qué ser relevantes en sí en la historia del propio juego, dependerá del caso. Son personajes como: El Señor Limbo, el Líder de las criaturas oscuras o el Paladín Alado. _
+_Nota: estos personajes son gente importante dentro de la historia del mundo del que vienen los personajes, o del Limbo. No tienen por qué ser relevantes en sí en la historia del propio juego, dependerá del caso. Son personajes como: El Señor Limbo, el Líder de las criaturas oscuras o el Paladín Alado._
 
