@@ -21,9 +21,9 @@ Los personajes del mundo también tienen apariencia de fantasma, diferentes lo j
 
 Primeras ideas de personajes del mundo:
 
-_Nota: como los personajes son fantasmas y realmente a penas tienen recuerdos, hasta que se avance en el juego, en realidad no tendrían que tener género alguno (no se va a notar), yo lo indico por si hiciera falta en algún momento, como para referirse a ellos (o a quienes eran en vida) en tercera persona, y para cuando ya se revele quienes son, si es que eso ocurre.
+_Nota: como los personajes son fantasmas y realmente a penas tienen recuerdos, hasta que se avance en el juego, en realidad no tendrían que tener género alguno (no se va a notar), yo lo indico por si hiciera falta en algún momento, como para referirse a ellos (o a quienes eran en vida) en tercera persona, y para cuando ya se revele quienes son, si es que eso ocurre._
 
-Nota2: Todo esto son ideas y muchas dependerán de lo que se implemente en el juego o se decida más adelante, pero así empezamos a darles forma._
+_Nota2: Todo esto son ideas y muchas dependerán de lo que se implemente en el juego o se decida más adelante, pero así empezamos a darles forma._
 
 * **Herrera**: Trabaja desde joven en la forja con su padre, heredó la herrería cuando este murió. No sabe por qué traes cartas a una herrería, pero dice que si hay alguna forma de mejorarlas lo hará. Puede mejorar cartas, también podría dedicarse a mejorar equipo, además de o en lugar de mejorar cartas, o a **identificarlo** pudiendo decir a quién pertenece. Se representa con un martillo o cinturón de herramientas.
 * **Bardo**: Era un buen amigo del protagonista en vida, pero sólo recuerda un montón de historias de las que no sabe su veracidad. Este personaje podría **servir como Ayuda al jugador**, tendrá textos de tipo tutorial/ayuda para que el jugador pueda acceder a información que se haya dado, incluso de ser posible podría dar pistas al jugador sobre lo que tiene/puede hacer. Probablemente sea el personaje que más información sobre la historia/contexto pueda dar a lo largo del juego. Se representa con un laúd u otro instumento.
