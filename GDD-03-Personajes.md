@@ -49,3 +49,13 @@ _Nota: Estos personajes tienen menos relevancia, su interacción con ellos es m�
 ## Personajes Especiales
 _Nota: estos personajes son gente importante dentro de la historia del mundo del que vienen los personajes, o del Limbo. No tienen por qué ser relevantes en sí en la historia del propio juego, dependerá del caso. Son personajes como: El Señor Limbo, el Líder de las criaturas oscuras o el Paladín Alado._
 
+# Historia General
+
+_Como propuesta inicial:_
+
+La historia trata de un mundo que estaba siendo atacado por criaturas oscuras. Más que una pelea entre cielo e infierno en la tierra, aunque puede hablarse de cosas que parecen demonio o seres con alas, es como una lucha entre la luz y la oscuridad. Iba a haber una especie de batalla final con los líderes de cada bando implicados en ella. Mientras esto ocurría, había un grupo de gente que trataba de buscar una solución a lo que parecía el final de sus días de libertad ya que estaban a punto de ser invadidos, vencidos y sometidos por estas criaturas oscuras. Aquí estaba el protagonista, con más personajes, buscando un objeto que podía ayudarles. 
+
+Se trataba de un artefacto de gran poder en forma de cristal que debía llevar hasta un altar para despertar el poder que haría retirarse a las criaturas oscuras. Pero algo salió mal, algo inesperado que hizo que un montón de gente quedará con asuntos pendientes y en una situación en la que no se podía juzgar el destino de sus almas, cayendo y quedando todos atrapados en el Limbo. Sea lo que sea, sabemos quien tiene la culpa o, al menos, a quien la Proviencia le ha asignado la tarea de hacer algo para compensarlo.
+
+Los distintos lugares de las mazmorras están relacionados con el recorrido que hizo este grupo para conseguir y llevar el cristal al latar y con la situación que se vivía mientras ocurría esto. Algúnas opciones son: Bosque, Pantano, Cuevas, Ruinas, Mundo oscuro, Océano/Laguna, Volcán.
+
