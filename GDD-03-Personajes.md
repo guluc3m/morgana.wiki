@@ -1,7 +1,7 @@
 ## Introducción
-El protagonista del juego es un fantasma, al menos actualmente, que ha acabado en el Limbo tras su muerte en el mundo terrenal, sin memoria alguna de quién es y por qué está allí. Ahora, como habitante del Limbo, se ve obligado a adecentar aquel abandonado lugar como castigo/penitencia por lo que hizo en vida, aqune no lo recuerde, o simplemente porque al Señor Limbo, o Rey del Limbo, no le apetece tener vagos en sus dominios.
+El protagonista del juego es un fantasma, al menos actualmente, que ha acabado en el Limbo tras su muerte en el mundo terrenal, sin memoria alguna de quién es y por qué está allí. Ahora, como habitante del Limbo, se ve obligado a adecentar aquel abandonado lugar como castigo/penitencia por lo que hizo en vida, aqune no lo recuerde, o simplemente porque al Señor Limbo, o Rey del Limbo, no le apetece tener vagos en sus dominios. El resto de personajes tienen que ver con la historia/mundo en vida del personaje.
 
-## Apariencia
+## Apariencia Personaje Principal
 Como fantasma tendrá un aspecto sencillo de fantasmilla, quizá personalizable visualmente cuando obtenga cierto equipo en juego o a través de algún tipo de contenido obtenible/desbloqueable.
 
 ![](https://image.freepik.com/vector-gratis/icono-fantasma-espeluznante-personaje-dibujos-animados-halloween-doodle-ilustracion_71328-1110.jpg)
@@ -15,7 +15,21 @@ Parte de la historia del personaje podría representarse con breves diálogos o 
 
 El equipo, o cierto equipo, que el personaje pueda equiparse podría pertenecer a alguno de estos personajes o incluso a sí mismo cuando estaban vivos, haciendo referencia a la historia del juego y dando más contexto, desde datos relevantes a simples detalles. Ej de simple a detallado: La Espada de Cristal del Paladín Alado. La Espada de Cristal, cuentan que perteneció a un paladín tan visturoso que los Cielos le concedieron alas. Algrym, La Espada de Cristal: "El Gran Paladín Alado la blandió hasta sus últimas fuerzas en la batalla final contra las hordas oscuras. Cuando su luz se apagó, perdimos toda esperanza".
 
+## Personajes del Juego
+
 Los personajes del mundo también tienen apariencia de fantasma, diferentes lo justo para reconocerlos individualmente, podrían recuperar algún tipo de aspecto o vestimenta al avanzar el juego. Ej: quizá el jugador les pueda dar el equipo que les pertenece cuando descubra que les pertenecía.
+
+Primeras ideas de personajes del mundo:
+
+_Nota: como los personajes son fantasmas y realmente a penas tienen recuerdos, hasta que se avance en el juego, en realidad no tendrían que tener género alguno (no se va a notar), yo lo indico por si hiciera falta en algún momento, como para referirse a ellos (o a quienes eran en vida) en tercera persona, y para cuando ya se revele quienes son, si es que eso ocurre._
+
+* **Herrera**: Trabaja desde joven en la forja con su padre, heredó la herrería cuando este murió. No sabe por qué traes cartas a una herrería, pero dice que si hay alguna forma de mejorarlas lo hará. También podría dedicarse a mejorar equipo, además de o en lugar de mejorar cartas, o a **identificarlo** pudiendo decir a quién pertenece.
+* **Bardo**: Era un buen amigo del protagonista en vida, pero sólo recuerda un montón de historias de las que no sabe su veracidad. Este personaje podría **servir como Ayuda al jugador**, tendrá textos de tipo tutorial/ayuda para que el jugador pueda acceder a información que se haya dado, incluso de ser posible podría dar pistas al jugador sobre lo que tiene/puede hacer. Probablemente sea el personaje que más información sobre la historia/contexto pueda dar a lo largo del juego.
+* **Ladrona**: Es mejor persona de lo que podría parecer, pero le gusta vestir de oscuro y crearse un aura de misterio porque cree que así es más interesante. Podría duplicar cartas, conseguir ciertas cartas exclusivas (por ejemplo: tipo veneno) o dar información sobre otros personajes o sucesos cuando vaya recuperando la memoria.
+* **Mago**: Es muy muy joven, pero todo un prodigio, es un estudioso y tiene una gran memoria para cosas que al resto del mundo le dan igual, si puede aprender algo nuevo, se apunta. Podría dar información sobre ciertas criaturas y cómo vencerlas, conseguir ciertas cartas exclusivas (por ejemplo: carta de hechizo o efecto mágico, cartas para contrarrestar ataques o efectos), también puede dar información sobre los distintos lugares del juego o su historia.
+* **Clériga**: Siempre dispuesta a ayudar y llevar la luz a todo el que lo necesite. En este mundo existe un dios o conjunto de dioses, si no un poder divino intangible e informe, si queréis darle nombre, lo llamaremos la Providencia, así, la gente reza y le pide suerte a la Providencia. Este personaje hace que aparezcan altares/lugares de curación el las mazmorras y podría conseguir cartas exclusivas (por ejemplo: cartas de curación, cartas de luz).
+
+
 
 ## Detalles
 * A pesar de ser un fantasma, no atraviesa paredes (por lo general), esto puede ser una ironía/castigo resaltado por el Señor Limbo.
