@@ -15,6 +15,11 @@ Parte de la historia del personaje podría representarse con breves diálogos o 
 
 El equipo, o cierto equipo, que el personaje pueda equiparse podría pertenecer a alguno de estos personajes o incluso a sí mismo cuando estaban vivos, haciendo referencia a la historia del juego y dando más contexto, desde datos relevantes a simples detalles. Ej de simple a detallado: La Espada de Cristal del Paladín Alado. La Espada de Cristal, cuentan que perteneció a un paladín tan visturoso que los Cielos le concedieron alas. Algrym, La Espada de Cristal: "El Gran Paladín Alado la blandió hasta sus últimas fuerzas en la batalla final contra las hordas oscuras. Cuando su luz se apagó, perdimos toda esperanza".
 
+### Otros Detalles
+* A pesar de ser un fantasma, no atraviesa paredes (por lo general), esto puede ser una ironía/castigo resaltado por el Señor Limbo.
+* El cuerpo del personaje tiene transparencia, se puede ver ligeramente a través de él.
+* No tiene piernas, ergo va flotando, lo cual es maravilloso. Aún así, no vuela. Nueva ironía cortesía del Señor Limbo.
+
 ## Personajes Secundarios del Juego
 
 Los personajes del mundo también tienen apariencia de fantasma, diferentes lo justo para reconocerlos individualmente, podrían recuperar algún tipo de aspecto o vestimenta al avanzar el juego. Ej: quizá el jugador les pueda dar el equipo que les pertenece cuando descubra que les pertenecía.
@@ -41,9 +46,6 @@ _Nota: Estos personajes tienen menos relevancia, su interacción con ellos es m�
 * **Niña**: Admira a los grandes héroes que van a salvar el mundo de las criaturas oscuras, teniendo en cuenta que considera gran héroe a cualquiera que pueda enfrentarse a una, esto se debe a que las historias sobre criaturas oscuras que les cuentan a los niños son terribles. Este personaje podría introducir una  mecánica diferente, una **misión**, encontrar un objeto en X en un lugar Y, haría interesante o posible rejugar ciertos lugares, haciéndolos de nuevo intersantes, sobretodo las primera zona que será la más sencilla o básica. La niña conoce a muchos de los personajes del juego (personajes icónicos de ciudad, como Herrera, bardo o Ladrona), así que podría dar la identidad o una pista clave de alguno como recompensa. Se representa como un fantasma pequeño.
 * **Perro** u otro animal: Lo puedes rescatar de algún nivel y entonces aparece junto al resto de fantasmas, si te acercas mucho te sigue el resto del tiempo que estés por esa zona. No entra en mazmorra, sólo te sigue cuando estás fuera. Podría traerle algún objeto al personaje de vez en cuando (la relevancia del objeto es puede ser la que queramos). No lo recuerdas, pero es tu perro. Se representa como un fantasma más pequeño, con orejas y hocico.
 
+## Personajes Especiales
+_Nota: estos personajes son gente importante dentro de la historia del mundo del que vienen los personajes, o del Limbo. No tienen por qué ser relevantes en sí en la historia del propio juego, dependerá del caso. Son personajes como: El Señor Limbo, el Líder de las criaturas oscuras o el Paladín Alado. _
 
-
-## Detalles
-* A pesar de ser un fantasma, no atraviesa paredes (por lo general), esto puede ser una ironía/castigo resaltado por el Señor Limbo.
-* El cuerpo del personaje tiene transparencia, se puede ver ligeramente a través de él.
-* No tiene piernas, ergo va flotando, lo cual es maravilloso. Aún así, no vuela. Nueva ironía cortesía del Señor Limbo.
