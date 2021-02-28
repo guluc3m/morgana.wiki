@@ -1,13 +1,9 @@
 En esta sección se habla de los siguientes componentes del juego:
-* Jugabilidad deseada
 * Experiencia general de juego y aesthetics o sensaciones a transmitir
 * Interfaces y la navegación por las mismas
 * Sonidos
 * Modos de juego
 * Cómo  ve  el  jugador  el  juego  en  diferentes  momentos  o navega  por  el mismo
-
-## Jugabilidad desesada
-
 
 
 ## Interfaces y la navegación por las mismas
