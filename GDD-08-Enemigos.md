@@ -94,6 +94,39 @@ Por último, también existen los **Jefes**. Los **Jefes** son enemigos especial
 
 Los enemigos que aparecen en el juego poseen una ficha de enemigo que recoge todos aquellos aspectos de diseño referentes a ellos y que será reflejada en su mayor parte en el bestiario, siendo el bestiario un recurso de consulta dentro del juego en el que el jugador puede obtener información total o parcial de aquellos enemigos presentes en el juego. La estructura de la ficha de un enemigo contiene las mismas secciones que las presentadas en la sección *Cómo es un enemigo*.
 
+## Mundo 1. El bosque
+
+### Larva carnívora
+
+Las larvas carnívoras evolucionaron en el bosque donde las criaturas oscuras se dedicaron a cazar animales y emboscar a campesinos y viajeros. Su oscura presencia y la cantidad de cadáveres que empezaron a presentarse por los suelos del bosque causaron que las larvas que se alimentaban de la carroña empezaran a mutar y crecer más de lo debido convirtiéndose en reptantes depredadores que patrullaban el bosque en busca de cualquier ser vivo del que alimentarse.
+
+- Clase. Larva canívora
+- Nivel. 1
+- Salud. 7
+- Mazo.
+  - 
+- Estrategia. Jugar todas las cartas
+- Habilidades. Ninguna
+- Loot
+  - Seda
+
+### Enredadera asesina
+
+La influencia oscura del bosque propició la evolución de las plantas a estructuras flexibles y resistentes que pudieran adaptarse al terreno buscando los nutrientes necesarios para sobrevivir y llegando a desarrollar mecanismos de defensa con los que protegerse de los invasores. Las enredaderas asesinas son plantas bastante que extienden sus tallos tanto por la superficie como bajo tierra y son capaces de estrangular pequeñas criaturas o extremidades. Una única enredadera puede ser una molestia potencialmente mortal, pero encontrarse con más de una o acabar entre sus tallos durante un enfrentamiento contra otra criatura hostil es la mayor causa de muertes en el bosque durante los últimos tiempos.
+
+- Clase. Enredadera asesina
+- Nivel. 2
+- Salud. 10
+- Mazo.
+  - Enmarañar x 4
+  - Constreñir x 5
+- Mano. 3
+- Estrategia. Jugar todas las cartas
+- Habilidades. Debilidad al fuego
+- Loot
+  - Fibra
+  - Bayas
+
 ## El básico
 
 - Clase. POR DEFINIR
