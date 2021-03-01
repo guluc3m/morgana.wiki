@@ -11,8 +11,8 @@ Las mazmorras o mundos podrían representarse siempre con una estética similar 
 ![](https://runrunes.org/wp-content/uploads/2020/09/En-el-limbo-01.jpg)
 
 ## Zonas
-Las zonas propuestas ahora mismo según la historia del personaje son: Bosque, Pantano, Cuevas, Ruinas, Mundo oscuro, Océano/Laguna, Volcán.
-Puede haber más zonas que den contexto o que nos cuadren aunque no esté directamente relacionados con la historia, pero sí con el mundo d elos personajes, después de todo la historia no se muestra de forma evidente, líneal o cronológica al jugador como para que no pueda haber más lugares que los citados. 
+Las zonas propuestas ahora mismo según la historia del personaje son: **Bosque**, **Pantano**, **Cuevas**, **Ruinas**, **Mundo oscuro**, **Océano/Laguna**, **Volcán**.
+Puede haber más zonas que den contexto o que nos cuadren aunque no esté directamente relacionados con la historia, pero sí con el mundo d elos personajes, después de todo la historia no se muestra de forma evidente, líneal o cronológica al jugador como para que no pueda haber más lugares que los citados. Ejemplo: Montaña Nevada o Islas Flotantes.
 
 #### Características:
 * Las zonas contendrán entre 3 y 5 enemigos diferentes. Se contempla entre éstos versiones de criaturas de una zona modificadas para que cuadren en otra. Ejemplo: Oso en el Bosque y Oso Ígneo en el Volcán.
@@ -25,3 +25,5 @@ Puede haber más zonas que den contexto o que nos cuadren aunque no esté direct
 Podría haber zonas que fueran bastante pequeñas, pero tuvieran alguna característica concreta. Por ejemplo: un mapa que recuerde a un campo de batalla y que sirva para obtener un loot concreto o recuerdos del lugar. 
 
 O una mazmorra especial que contenga (aleatoriamente o no) mini-jefes y pueda servir para probar barajas, o como forma de presentar parte de la historia al jugador, o como parte de un evento (aquí los jefes o versión de enemigos más fuertes podrían ir cambiando cada X tiempo) para conseguir algún tipo de loot o mejora concreto.
+
+Plantearnos que la primera zona fuera una zona propia del Limbo, los enemigos son fantasmas (son lo que parecen). Podría servir como nivel de tutorial y se le podría dar otro uso más adelante.
