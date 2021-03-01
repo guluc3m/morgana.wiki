@@ -32,3 +32,5 @@ No lo necesita
 
 # ¿La vida se recuperar al salir de la mazmorra?
 Sí
+
+# ¿Los enemigos pueden variar de nivel siendo el mismo enemigo? ¿Cómo cambian las cartas, el loot o las estrategias de los enemigos en función del nivel?
