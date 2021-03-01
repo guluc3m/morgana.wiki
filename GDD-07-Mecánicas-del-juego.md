@@ -113,6 +113,7 @@ Indica el tipo de la carta. Las cartas pueden ser:
 * Todas las cartas poseen un requisito de "Pericia".
 * La "Pericia" es una característica del personaje que va aumentando a medida que sube de nivel y progresa en los niveles/stages.
 * El jugador podrá equiparse y añadirse a la baraja cartas que tengan una Pericia <= A la Pericia del personaje.
+* ALTERNATIVA: La Pericia en vez de ser un "nivel mínimo" para poder usar la carta, es un coste para poder incluirla en el mazo (rollo Gwent).
 
 ### Daño
 
