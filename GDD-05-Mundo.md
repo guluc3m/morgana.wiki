@@ -18,6 +18,7 @@ Puede haber más zonas que den contexto o que nos cuadren aunque no esté direct
 * Las zonas contendrán entre 3 y 5 enemigos diferentes. Se contempla entre éstos versiones de criaturas de una zona modificadas para que cuadren en otra. Ejemplo: Oso en el Bosque y Oso Ígneo en el Volcán.
 * La primera vez que el jugador entre no encontrará todos los enemigos disponibles, solo los más básicos. Esto permite que haya algún enemigo más fuerte o especial que haya que desbloquear de alguna forma. Para que el jugador conozca la mecánica se podría desbloquear uno de éstos enemigos justo depsués de que el jugador se pase la mazmorra por primera vez. Además si el jugador nunca ha lugado contra ese tipo de enemigo, se le presentará en forma de fantasma, así siempre lleamará la atención un enemigo nuevo.
 * Estos enemigos más fuertes son los que pueden tener habilidades especiales y de los que se puede conseguir materiales especiales. Por ejemplo: Entre las criaturas de las Ruinas está el poder de Robar Vida, pero no la tienen los esqueletos, que son un enemigo básico, sino los Vampiros, que son un enemigo más poderoso que aparece más tarde.
+* Habrá elementos identificativos de cada lugar, que podrían estar en la primera versión de la mazmorra cuando todo es gris y recuerda al Limbo, para dar algo de ambientación y pista de dónde está/qué puede haber al jugador. Por ejemplo: en el Bosque, aunque esté todo gris, con fantasmas y aspecto de Limbo, hay algún que otro árbol que da la pista de que te encuentras en un bosque.
 
 
 ### Propuestas
@@ -27,3 +28,5 @@ Podría haber zonas que fueran bastante pequeñas, pero tuvieran alguna caracter
 O una mazmorra especial que contenga (aleatoriamente o no) mini-jefes y pueda servir para probar barajas, o como forma de presentar parte de la historia al jugador, o como parte de un evento (aquí los jefes o versión de enemigos más fuertes podrían ir cambiando cada X tiempo) para conseguir algún tipo de loot o mejora concreto.
 
 Plantearnos que la primera zona fuera una zona propia del Limbo, los enemigos son fantasmas (son lo que parecen). Podría servir como nivel de tutorial y se le podría dar otro uso más adelante.
+
+El primer nivel de cada lugar podría ser una mazmorra diseñada, en vez de generada aleatoriamente.
