@@ -97,3 +97,7 @@ Si ganas: Bien, esto es solo el calentamiento, ahora sal ahí y no me hagas arre
 Si pierdes: Espero que la próxima vez encuentres la salida en vez de fracasar de esta manera, a no ser que quieras ser un fantasma para siempre.
 
 Una vez en el lobby solo habrá un portal por el que entrar que dará a la primera mazmorra.
+
+# Storyboard Dani
+
+:(
