@@ -59,3 +59,41 @@ El amigote acompaña al jugador a la herrería/tienda donde conoce las mecanicas
 # 13
 
 A explorar mazmorras.
+
+-----------
+
+# Storyboard Mireya
+
+### 1 
+El jugador aparece en una zona, bastante oscura y vacía en la que puede moverse libremente. La zona es "infinita". 
+
+### 2
+Tras un rato (pueden ser segundos) vagando, el jugador no se puede mover y aparece una voz omnisciente que le habla (cuadro de texto en la parte superior de la pantalla). La hace comentarios sobre: 
+
+* Si vas a pasarte más tiempo vagando sin hacer nada
+* Hace alusión a que no tienes memoria y no sabes dónde está
+* Se presenta como el Señor Limbo y que si quieres tener recuerdos tendrás que currártelo.
+
+### 3
+El jugador aparece en una mazmorra de Limbo, lo único que hay es una "puerta" para continuar. (Concepto de mazmorra y de progresión por salas)
+
+### 4
+Al entrar en la siguiente sala, vuelve a hablar la voz. En esta sala hay un único enemigo, necesario derrotarle para continuar. La voz dice que:
+
+* Al no tener recuerdos todos los enemigos le parecerá **iguales**. (Concepto de enemigos fantasma)
+* Si no demuestra que sabe defenderse no podrá continuar. (Inevitable enfrentamiento para presentar sistema de combate)
+
+El jugador se moverá hasta el enemigo, si lo vemos necesario que sea el enemigo quien se acerque. Aquí hay que tener en cuenta que el jugador no puede morir, para evitar dilatar el tutorial, para eso el enemigo podría tener solo la opción de curarse o bloquear daño, el jugador debería jugar al menos dos turnos para ganar. Tras ganar puede salir por el portal nuevo. Mirar si bloquear el anterior o que puede ir aunque no haya nada.
+
+### 5
+Si tenemos boss de final de mazmorra: Podemos poner en la siguiente sala de nuevo la voz advirtiendo que habrá enemigos **únicos** mucho más poderosos, pero que tendrá que demostrar que vale para llegar a encontrarlos y conseguir no ser patéticamente derrotado por ellos (Cocepto de boss de final de marmorra). La sala contendría un boss. gane o pierda el jugador aparecerá luego en el "lobby" o lugar donde está cuando no está en mazmorra. Lo que puede cambiar es la frase del Señor Limbo según gane o pierda. (Si ganas sales por un portal de salida d ela mazmorra, que no estaba antes del enfrentamiento.)
+
+Si NO hay boss de mazmorra: Podemos poner en la siguiente sala de nuevo la voz advirtiendo que habrá enemigos más poderosos, pero que solo será capaz de encontrarlos cuando conozca lo suficiente el terreno y esté preparado para enfrentarlos (Concepto de enemigo desbloqueable). Podemos simplemente poner un enemigo más fuerte aquí y gane o pierda el jugador aparecerá luego en el "lobby" o lugar donde está cuando no está en mazmorra. Lo que puede cambiar es la frase del Señor Limbo según gane o pierda. (Si ganas sales por un portal de salida d ela mazmorra, que no estaba antes del enfrentamiento.)
+
+### 6
+
+Si ganas: Bien, esto es solo el calentamiento, ahora sal ahí y no me hagas arrepentirme de haberte dejado quedarte aquí.
+
+Si pierdes: Espero que la próxima vez encuentres la salida en vez de fracasar de esta manera, a no ser que quieras ser un fantasma para siempre.
+
+Una vez en el lobby solo habrá un portal por el que entrar que dará a la primera mazmorra.
