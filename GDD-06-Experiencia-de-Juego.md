@@ -57,6 +57,7 @@ Menú de personalización in-game del mazo de juego.
 ![Pantalla de tortas con los enemigos](https://cloud.gul.es/apps/files_sharing/publicpreview/bDTyAFGBKXYwWcR?x=638&y=531&a=true&file=11-Combate.png&scalingup=0)
 
 Diseño y disposición de la pantalla en los combates contra enemigos.
+NOTA: Estaría bien tener un log de las cartas jugadas y hay que definir el orden de juego.
 
 ## Modos de juego
 
