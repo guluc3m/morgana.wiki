@@ -100,5 +100,22 @@ Una vez en el lobby solo habrá un portal por el que entrar que dará a la prime
 
 # Storyboard Dani
 
-:(
+<Planteamiento suponiendo que en la historia el Sr.Limbo es el "malo", ya sea por payaso o malo de verdad, y hay que partirle la cara para "ganar">
 
+1. Se abre el juego y se está en la pantalla de inicio. El jugador le da a iniciar.
+
+2. La partida puede empezar con el fondo en negro y los diálogos de los momentos finales del protagonista. PERO sin decir quién es quién, todo son "????", por lo que no se sabe quién es quién.
+
+3. Después de este diálogo de momentos finales en los que muere el jugador, aparece ya como fantasma en una de las regiones del Limbo. Al comienzo de esta región se puede hacer un pequeño tutorial de movimiento y cuando el jugador avanza un poco se encuentra con el Sr.Limbo.
+
+4. Cuando el jugador se encuentra con el Sr.Limbo le contará alguna movida y le dará su baraja inicial. Con esta baraja inicial se enfrentará al Sr.Limbo y, obviamente perderá, pero servirá para introducir al jugador en la mecánica de las cartas.
+
+5. Después de perder, el Sr.Limbo se marchará, le podría decir algo rollo "ven a buscarme si te atreves o algo así", y el jugador podrá explorar libremente esta zona inicial.
+
+6. En la zona inicial habrá una serie de enemigos no muy complicados y uno de los NPCs que pululán luego en la base. Este NPC se ve atacado (a pesar de ser un fantasma) por alguno de los bichos que hay en la mazmorra, y tú como buena persona vas a ayudarle venciendo a los bichos con el mazo que te dió el Sr.Limbo.
+
+7. Tras vencer a los bichos se acaba la mazmorra. El personaje del jugador le contará porqué quiere partirle la cara al Sr.Limbo y que haciendo eso podría "ascender". El NPC le dice que ok y se lleva al jugador a la base con una frase estilo "Me encontré este pueblo abandonado, puedes venir si quieres".
+
+8. En la base, el NPC puede hablarle al jugador de las otras zonas que hay en el juego, y se le podría desbloquear la 1º zona. Una vez el jugador se pase la primera zona podrían desbloquearse 2 o más (TBD).
+
+Dado que el Sr.Limbo debería ser absurdamente fuerte, habría que pensar en algún tipo de mecánica u objeto que estén "repartidos" por las distintas mazmorras/zonas del mapa, de forma que sirva de incentivo en la historia para explorar las distintas zonas (y acabarlas). Ya que completándolas se podrían obtener esos poderes para acabar derrotando al Sr.Limbo, y quien sabe, quizás podrían servir también para ayudar a los NPCs que te encuentras.
