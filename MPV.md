@@ -38,3 +38,22 @@
   - 1 material conseguible únicamente del mini-jefe
   - 2 materiales conseguibles únicamente de cofres
 - No habrá tienda ni cartas presentes únicamente en la mazmorra (todas las nuevas cartas de deben forjar)
+
+# Propuesta Dani
+MVP - Mecánicas
+- Pantalla Inicio (Opcional)
+- Mapa (Opcional)
+- Menú de opciones/pausa (Opcional)
+- Mazmorra (Obligatoria)
+  - Movimiento dentro de la mazmorra
+  - Cofres, puertas
+  - Generación procedural (Muy out-of-scope ahora mismo creo yo)
+- Enemigos (Obligatorio)
+  - Minijefe
+  - Jefe (Opcional o quizás necesario, depende de como queramos plantear los jefes)
+- Combate (Obligatorio)
+- Obtención de cartas (Recomendable)
+  - Gestión del mazo (Recomendable)
+- Cartas de daño (Obligatorio)
+- Personalización del personaje (Opcional)
+- IA "medio elaborada" de los enemigos (No necesario)
