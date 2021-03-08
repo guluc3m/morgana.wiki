@@ -126,4 +126,8 @@ No incluiría en MVP:
   - Sería necesario un mini-inventario donde poder usar las pociones obtenidas y si eso, ver los materiales obtenidos.
   - Inventario: HUD dentro del juego
   - HUD de la forja
-  - Gestión de mazo (si lleva mucho trabajo, pos no)
+  - Visualizar mazo equipado
+  - Si lleva mucha trabajo pues... ya tal:
+    - Gestión de mazo
+    - Gestión de equipo
+
