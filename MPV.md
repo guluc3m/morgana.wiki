@@ -93,3 +93,37 @@ No incluiría en MVP:
 
 - Batallas múltiples
 - Sistemas de gasto de energía, pagos por carta.
+
+
+# MVP Conjunto
+
+- Pantalla de título (Ya está hecha)
+- Lobby
+  - Lobby con 1 entrada a una mazmorra y las entradas al resto de mazmorras "bloqueadas", pero que se vea de alguna forma que hay + niveles.
+  - Lobby tendrá 0 NPCs
+  - Lobby tendrá la forja de cartas (disponible después de pasarse la mazmorra de demo). Donde se podrán crear y mejorar cartas.
+    - En este MVP se necesitarán 2 objetos para mejorar/crear cartas.
+- Mazmorra 
+  - La mazmorra estará dividida en 2 niveles. Nivel 1 más fácil que el Nivel 2.
+  - En este MVP la primera sala del primer nivel consistirá en 1 cofre y un enemigo para enseñar al jugador las mecánicas básicas.
+  - Al menos 1 enemigo que permita demostrar que se pueden aplicar estados.
+  - Al menos 1 cofre más para obtener loot asegurado. En estos cofres se podrá encontrar objetos consumibles (pociones).
+  - En el nivel 2, al menos 1 mini-jefe con debilidad para poder utilizar una carta que sea más efectiva. Por ejemplo, mini-jefe de fuego y carta de agua.
+  - Cuando se vence al mini-jefe/jefe del último nivel se desbloquea un portal para salir, pero no se le manda directamente al jugador, para así darle oportunidad de seguir explorando el nivel.
+  - Si los enemigos te derrotan: Pueh vuelve ar Limbo.
+  - Cuando se salga se deberá tener los recursos suficientes para poder utilizar la forja por primera vez.
+- Combate
+  - Habrá combates entre 1 y 2 enemigos. En el primer nivel solo contra 1 enemigo cada vez, en el segundo nivel entre 1 y 2.
+  - Las cartas disponibles en total serán alrededor de 5 mecánicas distintas por el lado del jugador y 3 por el lado de los enemigos (pueden repetir mecánicas del jugador, duh). Quizás unas pocas más si incluimos al mini-jefe/jefe.
+  - Alrededor de 2 cartas diferentes por mecánica.
+  - Cartas en la mano TBD in testing.
+  - Cantidad de vida TBD in testing.
+  - NO se puede huir de los combates.
+  - Al finalizar el combate el jugador será recompensado con:
+    - Experiencia
+    - Drop-rate del enemigo(s)
+- Menús
+  - Sería necesario un mini-inventario donde poder usar las pociones obtenidas y si eso, ver los materiales obtenidos.
+  - Inventario: HUD dentro del juego
+  - HUD de la forja
+  - Gestión de mazo (si lleva mucho trabajo, pos no)
