@@ -95,7 +95,7 @@ MVP - Versión menos mínima
 - Una pantalla (aunque sea una sola imagen) con una breve introducción y controles.
 - El sistema de enemigo fantasma la primera vez que luchas con él, que luego ya se ve normal.
 
-No incluiría en NVP:
+No incluiría en MVP:
 
 - Batallas múltiples
 - Sistemas de gasto de energía, pagos por carta.
