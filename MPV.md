@@ -1,0 +1,40 @@
+# Propuestas Adri
+
+- Los enemigos aparecen en el mapa deambulando y/o persiguiendo al jugador si se acerca
+  - Hay 4 formas de representar a los grupos de enemigos (bajo nivel, alto nivel, mini-jefe, jefazo)
+- Tocar a un enemigo lleva a la pantalla de duelo. Si se gana el duelo aparece una pantalla con la XP y objetos ganados, si se pierde, el jugador transita al *lobby* del limbo.
+- El personaje puede subir de nivel hasta nivel 10, en cada nivel aumenta su vida en 10 puntos, en cada nivel par aumenta en 1 su destreza y en los niveles 4,7 y 10 aumenta en 1 la cantidad de cartas que puede tener en la mano.
+- El jugador puede explorar 3 fases de la mazmorra de bosque, la primera con 3 *stages*, la segunda con 4 y la última con 6 + 1 (la del jefazo que será por diseño)
+- En el limbo hay un lugar donde el jugador puede realizar duelos rápidos con cualquier enemigo que haya descubierto completamente configurando el grupo y el nivel de cada enemigo. Estos duelos no otorgan experiencia ni objetos, y al perder el jugador reaparece en la misma sala. Este lugar también será de gran utilidad durante el desarrollo para probar enemigos y cartas.
+- Los enemigos son:
+  - Un enemigo básico que aparecerá por primera vez en el limbo como primer combate del juego.
+  - 2 enemigos básicos que aparecerán en la primera fase de la mazmorra bosque. Uno no tiene nada de especial y el segundo tiene un combate molesto.
+  - Un enemigo que aparecerá a partir de la segunda fase del bosque y sea peligroso y duro.
+  - Un enemigo que aparecerá a partir de la segunda fase del bosque y requerirá de un tipo de daño en particular para que el combate sea "fácil" y que de no usarse será muy duro.
+  - Un mini-jefe que requiera varios turnos para ser abatido y sea bastante duro.
+  - Un jefe que posea una estrategia bien definida que escale en el tiempo y que requiera de una o dos cartas concretas en momentos determinados para tener más oportunidades de abatirlo.
+- El juego debe contar con 20 cartas jugables por el jugador, siendo 10 cartas básicas, de las cuales 5 tendrán posibilidad de aumentar una vez su nivel y 5 cartas que sean exiliadas al usarse.
+- Los enemigos deben contar con un total de entre 15 y 25 cartas distintas.
+- Entre las cerca de 40 cartas que componen el juego debe haber cartas que:
+  - Inflijan daño
+  - Curen daño
+  - Obliguen a descartar carta en el momento
+  - Obliguen a descartar carta al comienzo del turno
+  - Inflijan daño en el tiempo al comienzo del turno (contadores)
+  - Inflijan daño de un tipo distinto al básico
+  - Permitan robar carta
+  - Añadan armadura
+  - Generen cartas temporales
+  - Tengan coste de energía
+  - inflijan daño varias veces
+  - Tengan en cuenta la vida máxima
+  - Hagan daño a varios objetivos
+- Debe haber un sitio de mejora o forja de cartas
+- Debe haber cofres en las mazmorras de los cuales conseguir objetos
+- Los objetos (no cartas) presentes en el juego son:
+  - Poción de vida, conseguible en cofres y de algunos enemigos
+  - 4 tipos de material obtenible de los enemigos comunes o cofres
+  - 2 materiales conseguibles únicamente de enemigos comunes
+  - 1 material conseguible únicamente del mini-jefe
+  - 2 materiales conseguibles únicamente de cofres
+- No habrá tienda ni cartas presentes únicamente en la mazmorra (todas las nuevas cartas de deben forjar)
