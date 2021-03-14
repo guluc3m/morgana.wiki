@@ -53,6 +53,8 @@ Menú de personalización del personaje. NOTA: La imagen no es solamente la cara
 
 Menú de personalización in-game del mazo de juego.
 
+#### PROPUESTAS DE INTERFAZ: [UI 1](https://gameuidatabase.com/uploads/Stormbound08312020-014648-51361.jpg), [UI 2](https://interfaceingame.com/wp-content/uploads/legends-of-runeterra-mobile/legends-of-runeterra-mobile-select-cards.png), [UI 3](https://interfaceingame.com/wp-content/uploads/gwent-the-witcher-card-game/gwent-the-witcher-card-game-monsters-starter-deck-1920x1080.jpg), [UI 4](https://gameuidatabase.com/uploads/Mythgard07152020-074213-13940.jpg)
+
 ### Pantalla de tortas con los enemigos
 ![Pantalla de tortas con los enemigos](https://cloud.gul.es/apps/files_sharing/publicpreview/bDTyAFGBKXYwWcR?x=638&y=531&a=true&file=11-Combate.png&scalingup=0)
 
