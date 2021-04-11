@@ -12,30 +12,22 @@ El juego estará compuesto de 4 mecánicas principales:
 
 El nivel se explorará de forma libre colisionando con objetos sólidos, pudiendo interacturar con los objetos del mismo y pudiendo enfrentarse a los enemigos que habiten el nivel.
 
-La vista durante la exploración será [isométrica](https://www.google.com/search?q=vista+isom%C3%A9trica+juego&tbm=isch&ved=2ahUKEwj7iJny6-fuAhWQIRoKHXfTCOcQ2-cCegQIABAA&oq=vista+isom%C3%A9trica+juego&gs_lcp=CgNpbWcQAzICCAA6BAgAEB46BggAEAgQHjoECAAQGFCXBVi4DGCKDWgAcAB4AIABoQGIAeADkgEDMC4zmAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=rkkoYPv5C5DDaPemo7gO&bih=938&biw=1920&client=firefox-b-d).
+La vista durante la exploración será cenital.
 
-En los niveles tendremos 4 tipos de objetos/assets distintos con los que interactuar:
+En los niveles tendremos 3 tipos de objetos/assets distintos con los que interactuar:
 
-1. Puertas:
-    * Las puertas separan las distintas salas con las que se compone un nivel.
-    * El jugador no tiene visión de la sala detrás de la puerta cerrada.
-    * El jugador es totalmente libre de moverse por las salas una vez haya abierto la puerta.
-    * Las puertas pueden necesitar de llaves para abrirse, por lo tanto en ese caso, el jugador deberá obtener previamente la llave.
-    * Todas las llaves valen para todas las puertas.
-
-2. Objetos:
+1. Objetos:
     * Cofres. Los cofres pueden contener cualquier tipo de objeto presente en el juego, equipamiento, cartas, consumibles... y por ahora ya.
-    * Llaves. Como previamente indicado, las llaves se utilizarán para abrir puertas.
     * Cartas. Cartas presente en el juego, pueden ser nuevas o duplicados.
     * Consumibles. Objetos de un solo uso. Lista de objetos existentes:
         * Poción de Vida: Restaura vida.
         * Poción de Destreza: Aumenta la destreza disponible para el siguiente combate.
 
-3. Cambios de nivel:
+2. Cambios de nivel:
     * Para pasar a niveles más avanzados o difíciles, deberá existir en cada nivel una puerta o similar, que permita seguir avanzando.
     * No se puede volver hacia niveles previos.
 
-4. Enemigos:
+3. Enemigos:
     * Uno de los aspectos más importantes del nivel.
     * El número de enemigos se podrán diferenciar desde la vista isométrica a través de su miniatura, pero solo entre "enemigo individual" y "múltiples enemigos".
     * Los combates serán como máximo contra 3 enemigos diferentes.
@@ -49,6 +41,17 @@ En los niveles tendremos 4 tipos de objetos/assets distintos con los que interac
     * Los "Mini Jefes" y los "Jefes" siempre dejarán siempre un botín al ser vencidos.
     * TBD: Puede que algunos enemigos tengan debilidad contra cierto tipo de cartas, por ejemplo, un slime de fuego es débil a una carta de agua.
     * TBD: Los enemigos tendrán un area de influencia y si el jugador entra dentro de ella, le perseguirán para entablar combate.
+
+Estos niveles serán representado en el código de la siguiente manera:
+
+1. Cada nivel estará definido por una escena compuesta por 3 tilemaps y 1 Node2D para definir posiciones + 1 json que define la información del nivel.
+  1. Tilemap "fondo": Es el fondo genérico de la escena. El jugador no debería colisionar con esto
+  2. Tilemap "marco": Marco más externo del mapa. El jugador debería colisionar con esto
+  3. Tilemap "nivel": Por separación del "marco" y el "contenido del nivel" existe este tilemap. Aquí se definirían las distintas salas, pasillos y demases que componen el nivel.
+  4. Node2D "posiciones": Nodo2D del que colgarán como mínimo 2 Position2D: jugador y portal, y como máximo, los nodos que sean necesarios para representar las posiciones iniciales de todos los elementos en el nivel actual. Cada uno de los elementos presentes en este Node2D deberá pertenecer a alguno de los grupos definidos en el json del nivel para poder ser cargado correctamente.
+  5. Json del nivel: Este Json especifica en forma diccionario los valores con los que se deben inicializar todos los elementos presentes en el mapa (a excepción del jugador que se carga en base a los últimos datos guardados del mismo). Esto significa que aquí se define por ejemplo: Tipo de enemigo para cada uno de los mismos definidos, tipos de cofres y recompensas posibles (si son fijas las recompensas), a dónde lleva el portal del nivel (a otro nivel o de vuelta al Limbo (finalizar))
+
+Más información en el script `` de `real_deal/scripts/map/niveles/LevelLoader` y en los mapas definidos en la carpeta `real_deal/scenes/map/niveles`
 
 ## Gestión de mazos
 
