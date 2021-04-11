@@ -64,11 +64,11 @@ Ejemplo de archivo de definición para el nivel "mvp_nivel1":
 				"enemigo1","enemigo2","enemigo3","enemigo4",
 				"enemigo5","enemigo6","enemigo7","enemigo8"
 			],
-			"tipo": "slime_basico"
+			"tipo": "slime-basico_1"
 		},
 		{
 			"nombre": "minijefe1,
-			"tipo": "slime_fuego_minijefe"
+			"tipo": "slime-fuego_minijefe_1"
 		}
 	],
 	"cofres": {
