@@ -51,7 +51,7 @@ Estos niveles serán representado en el código de la siguiente manera:
   4. Node2D "posiciones": Nodo2D del que colgarán como mínimo 2 Position2D: jugador y portal, y como máximo, los nodos que sean necesarios para representar las posiciones iniciales de todos los elementos en el nivel actual. Cada uno de los elementos presentes en este Node2D deberá pertenecer a alguno de los grupos definidos en el json del nivel para poder ser cargado correctamente.
   5. Json del nivel: Este Json especifica en forma diccionario los valores con los que se deben inicializar todos los elementos presentes en el mapa (a excepción del jugador que se carga en base a los últimos datos guardados del mismo). Esto significa que aquí se define por ejemplo: Tipo de enemigo para cada uno de los mismos definidos, tipos de cofres y recompensas posibles (si son fijas las recompensas), a dónde lleva el portal del nivel (a otro nivel o de vuelta al Limbo (finalizar))
 
-Más información en el script `` de `real_deal/scripts/map/niveles/LevelLoader` y en los mapas definidos en la carpeta `real_deal/scenes/map/niveles`
+Más información en el script de `real_deal/scripts/map/niveles/LevelLoader` y en los mapas definidos en la carpeta `real_deal/scenes/map/niveles`
 
 ## Gestión de mazos
 
