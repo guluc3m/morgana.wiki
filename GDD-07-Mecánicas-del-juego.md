@@ -67,7 +67,7 @@ Ejemplo de archivo de definición para el nivel "mvp_nivel1":
 			"tipo": "slime_basico_1"
 		},
 		{
-			"nombre": "minijefe1,
+			"nombre": "minijefe1",
 			"tipo": "slime-fuego_minijefe_1"
 		}
 	],
