@@ -90,6 +90,29 @@ Sin embargo, como mecanismo de regulación de progresión, ciertas salas de cada
 
 Por último, también existen los **Jefes**. Los **Jefes** son enemigos especialmente poderosos dentro del nivel de profundidad en el que se encuentran y son completamente ineludibles, suponen una auténtica barrera en el progreso del juego y su superación siempre lleva asociada recompensas muy valiosas y el avance argumental de la historia, así como un cambio muy notable en el estado del juego, como puede ser desbloquear una nueva mazmorra, recetas de construcción o mejora en los artículos obtenibles en tiendas.
 
+# Cómo definir un enemigo
+
+Los enemigos disponibles se encuentran en el json "enemies_database.gd" en la carpeta "real_deal/scripts/utils" dentro de la variable DATA
+
+```
+"nombre del enemigo para relacionarlo con sus ficheros. Ej: slime_normal": {
+	"name": "Nombre del enemigo dentro del juego. Ej: Slime",
+	"scene": preload("res://Ruta/A/La/Escena/De/DuelEnemy.tscn"),
+	"animation": "Nombre del fichero con las animaciones. Normalmente igual que el nombre-clave",
+	"class": "Clase del enemigo",
+	"type": "Tipo de enemigo. Posibilidades: [ordinary]",
+	"level": Nivel del enemigo (número entero), # Algunas cosas podrías ser calculadas con funciones en el futuro
+	"max_hand_size": Tamaño máximo de cartas en su mano,
+	"draw_amount": Número de cartas que roba en cada turno,
+	"max_health": Vida máxima del enemigo,
+	"max_energy": Energía máxima del enemigo,
+	"deck": [` Lista con los nombres de las cartas del CardsDatabase que tiene en su mazo `],
+	"strategy": "Nombre de la estrategia (para la IA). Posibilidades: [basic] ",
+	"skills": [],
+        "loot": [ Tuplas (item, probabilidad) de objetos que puede dejar al morir. El item es el nombre definido en ItemDatabase.gd, y la probabilidad un flotante ]
+}
+```
+
 # Lista de enemigos
 
 Los enemigos que aparecen en el juego poseen una ficha de enemigo que recoge todos aquellos aspectos de diseño referentes a ellos y que será reflejada en su mayor parte en el bestiario, siendo el bestiario un recurso de consulta dentro del juego en el que el jugador puede obtener información total o parcial de aquellos enemigos presentes en el juego. La estructura de la ficha de un enemigo contiene las mismas secciones que las presentadas en la sección *Cómo es un enemigo*.
